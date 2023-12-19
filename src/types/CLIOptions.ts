@@ -35,4 +35,5 @@ export interface CLIOptions {
     userComposeDir: string,
     blocklisting: boolean,
     startup: boolean,
+    verbose: number
 }
