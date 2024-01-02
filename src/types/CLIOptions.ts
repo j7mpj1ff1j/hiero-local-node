@@ -36,4 +36,6 @@ export interface CLIOptions {
     blocklisting: boolean,
     startup: boolean,
     verbose: number
+    timestamp: string,
+    enableDebug: boolean
 }
