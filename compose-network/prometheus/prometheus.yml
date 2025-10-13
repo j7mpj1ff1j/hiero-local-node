@@ -20,3 +20,5 @@ scrape_configs:
       - targets: 
         - 'block-node:9999'
         - 'cadvisor:8080' 
+
+# Update: 2025-10-14
